@@ -1,6 +1,6 @@
 {
  "login": "yinghuajiai",
- "generated_at": "2026-11-29",
+ "generated_at": "2026-11-30",
  "born": "2026-08-24",
  "day_repo": {
   "2026-08-24": {
@@ -174,6 +174,9 @@
   },
   "2026-11-28": {
    "Nibnya": 5
+  },
+  "2026-11-29": {
+   "Nibnya": 1
   }
  },
  "prs": [
@@ -336,7 +339,7 @@
    "topics": [],
    "license": "AGPL-3.0",
    "created": "2026-09-12",
-   "pushed": "2026-11-28"
+   "pushed": "2026-11-29"
   },
   {
    "name": "yinghuajiai",
@@ -348,7 +351,7 @@
    "topics": [],
    "license": null,
    "created": "2026-10-25",
-   "pushed": "2026-11-28"
+   "pushed": "2026-11-29"
   },
   {
    "name": "juggler",
@@ -361,6 +364,18 @@
    "license": "AGPL-3.0",
    "created": "2026-10-12",
    "pushed": "2026-10-30"
+  },
+  {
+   "name": "LogFox",
+   "full_name": "yinghuajiai/LogFox",
+   "description": "Yet another LogCat reader for Android",
+   "language": null,
+   "stars": 0,
+   "fork": true,
+   "topics": [],
+   "license": "GPL-3.0",
+   "created": "2026-11-29",
+   "pushed": "2026-10-15"
   },
   {
    "name": "elder-launcher",
