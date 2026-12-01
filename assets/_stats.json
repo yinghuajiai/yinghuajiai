@@ -2,24 +2,24 @@
  "months": [
   {
    "year": 2026,
-   "month": 10,
-   "total": 223,
-   "active": 21,
-   "days": 31,
+   "month": 11,
+   "total": 121,
+   "active": 23,
+   "days": 30,
    "parts": [
-    215,
-    4,
-    4
+    121,
+    0,
+    0
    ]
   },
   {
    "year": 2026,
-   "month": 11,
-   "total": 119,
-   "active": 22,
-   "days": 30,
+   "month": 12,
+   "total": 16,
+   "active": 1,
+   "days": 1,
    "parts": [
-    119,
+    16,
     0,
     0
    ]
@@ -28,42 +28,26 @@
  "years": [
   {
    "year": 2026,
-   "total": 434,
+   "total": 452,
    "weeks": 15
   }
  ],
  "hourly": {
-  "total": 284,
-  "days": 50,
+  "total": 295,
+  "days": 53,
   "timezone": "Asia/Shanghai (UTC+8)",
   "top_days": [
    {
-    "date": "2026-11-13",
-    "count": 23
-   },
-   {
-    "date": "2026-11-07",
-    "count": 11
-   },
-   {
-    "date": "2026-11-06",
-    "count": 10
-   },
-   {
-    "date": "2026-11-10",
-    "count": 9
-   },
-   {
-    "date": "2026-11-03",
+    "date": "2026-12-01",
     "count": 8
    },
    {
-    "date": "2026-11-09",
-    "count": 8
+    "date": "2026-12-02",
+    "count": 1
    }
   ],
   "per_hour": [
-   33,
+   35,
    7,
    1,
    2,
@@ -77,16 +61,16 @@
    1,
    1,
    3,
-   0,
+   2,
    2,
    8,
    10,
    5,
    22,
-   26,
-   41,
-   62,
-   56
+   27,
+   43,
+   64,
+   58
   ],
   "source_repos": [
    "yinghuajimew/Nibnya",

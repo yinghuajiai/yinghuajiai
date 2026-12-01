@@ -1,6 +1,6 @@
 {
  "login": "yinghuajiai",
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-01",
  "born": "2026-08-24",
  "day_repo": {
   "2026-08-24": {
@@ -177,6 +177,15 @@
   },
   "2026-11-29": {
    "Nibnya": 1
+  },
+  "2026-11-30": {
+   "Nibnya": 2
+  },
+  "2026-12-01": {
+   "Nibnya": 16
+  },
+  "2026-12-02": {
+   "Nibnya": 1
   }
  },
  "prs": [
@@ -339,7 +348,7 @@
    "topics": [],
    "license": "AGPL-3.0",
    "created": "2026-09-12",
-   "pushed": "2026-11-29"
+   "pushed": "2026-12-01"
   },
   {
    "name": "yinghuajiai",
@@ -351,7 +360,7 @@
    "topics": [],
    "license": null,
    "created": "2026-10-25",
-   "pushed": "2026-11-29"
+   "pushed": "2026-11-30"
   },
   {
    "name": "juggler",
