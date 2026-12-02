@@ -10,10 +10,10 @@
 <text x="32" y="56.15" font-size="9.5" fill="#B49CA8" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">60</text>
 <line x1="40" y1="24.00" x2="890" y2="24.00" stroke="#F7EAF0" stroke-width="1" stroke-dasharray="1 4"/>
 <text x="32" y="27.40" font-size="9.5" fill="#B49CA8" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">80</text>
-<rect x="47.44" y="88.69" width="20.54" height="50.31" fill="#F4799C" rx="1.5"/>
-<text x="57.71" y="84.19" font-size="9" fill="#B49CA8" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">35</text>
-<rect x="82.85" y="128.94" width="20.54" height="10.06" fill="#F4799C" rx="1.5"/>
-<text x="93.12" y="124.44" font-size="9" fill="#B49CA8" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">7</text>
+<rect x="47.44" y="87.25" width="20.54" height="51.75" fill="#F4799C" rx="1.5"/>
+<text x="57.71" y="82.75" font-size="9" fill="#B49CA8" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">36</text>
+<rect x="82.85" y="127.50" width="20.54" height="11.50" fill="#F4799C" rx="1.5"/>
+<text x="93.12" y="123.00" font-size="9" fill="#B49CA8" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">8</text>
 <rect x="118.27" y="137.56" width="20.54" height="1.44" fill="#F4799C" rx="1.5"/>
 <text x="128.54" y="133.06" font-size="9" fill="#B49CA8" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">1</text>
 <rect x="153.69" y="136.12" width="20.54" height="2.88" fill="#F4799C" rx="1.5"/>
@@ -47,8 +47,8 @@
 <text x="730.62" y="102.88" font-size="9" fill="#B49CA8" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">22</text>
 <rect x="755.77" y="100.19" width="20.54" height="38.81" fill="#F4799C" rx="1.5"/>
 <text x="766.04" y="95.69" font-size="9" fill="#B49CA8" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">27</text>
-<rect x="791.19" y="77.19" width="20.54" height="61.81" fill="#F4799C" rx="1.5"/>
-<text x="801.46" y="72.69" font-size="9" fill="#B49CA8" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">43</text>
+<rect x="791.19" y="75.75" width="20.54" height="63.25" fill="#F4799C" rx="1.5"/>
+<text x="801.46" y="71.25" font-size="9" fill="#B49CA8" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">44</text>
 <rect x="826.60" y="47.00" width="20.54" height="92.00" fill="#F4799C" rx="1.5"/>
 <text x="836.88" y="42.50" font-size="9" fill="#B49CA8" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">64</text>
 <rect x="862.02" y="55.62" width="20.54" height="83.38" fill="#F4799C" rx="1.5"/>

@@ -15,11 +15,11 @@
   {
    "year": 2026,
    "month": 12,
-   "total": 16,
-   "active": 1,
-   "days": 1,
+   "total": 19,
+   "active": 2,
+   "days": 2,
    "parts": [
-    16,
+    19,
     0,
     0
    ]
@@ -28,13 +28,13 @@
  "years": [
   {
    "year": 2026,
-   "total": 452,
+   "total": 455,
    "weeks": 15
   }
  ],
  "hourly": {
-  "total": 295,
-  "days": 53,
+  "total": 298,
+  "days": 54,
   "timezone": "Asia/Shanghai (UTC+8)",
   "top_days": [
    {
@@ -43,12 +43,16 @@
    },
    {
     "date": "2026-12-02",
+    "count": 3
+   },
+   {
+    "date": "2026-12-03",
     "count": 1
    }
   ],
   "per_hour": [
-   35,
-   7,
+   36,
+   8,
    1,
    2,
    0,
@@ -68,7 +72,7 @@
    5,
    22,
    27,
-   43,
+   44,
    64,
    58
   ],
