@@ -1,6 +1,6 @@
 {
  "login": "yinghuajiai",
- "generated_at": "2026-12-05",
+ "generated_at": "2026-12-06",
  "born": "2026-08-24",
  "day_repo": {
   "2026-08-24": {
@@ -148,7 +148,7 @@
    "Nibnya": 7,
    "ForceCloseOreUI-android": 5,
    "yinghuaji-ForceCloseOreUI": 5,
-   "closeoreUI-signature": 5,
+   "android-closeoreUI-signature": 5,
    "CloseOreUI-iOS-IPA-Patcher": 1
   },
   "2026-11-14": {
@@ -192,6 +192,16 @@
   },
   "2026-12-04": {
    "Nibnya": 1
+  },
+  "2026-12-05": {
+   "Nibnya": 2
+  },
+  "2026-12-06": {
+   "Nibnya": 2,
+   "windows-closeoreUI-signature": 5,
+   "wer-proxy-poc": 2,
+   "1": 2,
+   "ForceCloseOreUI-windows": 1
   }
  },
  "prs": [
@@ -345,6 +355,42 @@
  ],
  "repos": [
   {
+   "name": "windows-closeoreUI-signature",
+   "full_name": "yinghuajiai/windows-closeoreUI-signature",
+   "description": "从 Minecraft.Windows.exe 推导并校验 OreUI 配置函数的字节特征码（PE/x64，纯静态分析）",
+   "language": "Python",
+   "stars": 0,
+   "fork": false,
+   "topics": [],
+   "license": "MIT",
+   "created": "2026-12-06",
+   "pushed": "2026-12-06"
+  },
+  {
+   "name": "wer-proxy-poc",
+   "full_name": "yinghuajiai/wer-proxy-poc",
+   "description": "Minecraft Bedrock (Windows) 的无注入器 DLL 加载路径：WERHandler.dll 代理",
+   "language": "C++",
+   "stars": 0,
+   "fork": false,
+   "topics": [],
+   "license": null,
+   "created": "2026-12-06",
+   "pushed": "2026-12-06"
+  },
+  {
+   "name": "1",
+   "full_name": "yinghuajiai/1",
+   "description": null,
+   "language": null,
+   "stars": 0,
+   "fork": false,
+   "topics": [],
+   "license": null,
+   "created": "2026-08-29",
+   "pushed": "2026-12-06"
+  },
+  {
    "name": "Nibnya",
    "full_name": "yinghuajiai/Nibnya",
    "description": "An Android NBT editor for Minecraft Bedrock, powered by Shizuku for /data access. | 一款基于 Shizuku 的安卓 Minecraft 基岩版 NBT 数据编辑器，支持 Android 6~13",
@@ -354,7 +400,7 @@
    "topics": [],
    "license": "AGPL-3.0",
    "created": "2026-09-12",
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-06"
   },
   {
    "name": "yinghuajiai",
@@ -366,7 +412,7 @@
    "topics": [],
    "license": null,
    "created": "2026-10-25",
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-05"
   },
   {
    "name": "juggler",
@@ -403,18 +449,6 @@
    "license": "AGPL-3.0",
    "created": "2026-08-24",
    "pushed": "2026-09-12"
-  },
-  {
-   "name": "1",
-   "full_name": "yinghuajiai/1",
-   "description": null,
-   "language": null,
-   "stars": 0,
-   "fork": false,
-   "topics": [],
-   "license": null,
-   "created": "2026-08-29",
-   "pushed": "2026-08-29"
   },
   {
    "name": "blocktopograph",
