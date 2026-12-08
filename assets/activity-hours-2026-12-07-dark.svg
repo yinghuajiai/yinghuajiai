@@ -29,8 +29,10 @@
 <rect x="578.69" y="99.00" width="20.54" height="25.00" fill="#F4799C" rx="1.5"/>
 <text x="588.96" y="94.50" font-size="9" fill="#8A6E7C" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">1</text>
 <rect x="614.10" y="122.00" width="20.54" height="2" fill="#2A1E26" rx="1"/>
-<rect x="649.52" y="122.00" width="20.54" height="2" fill="#2A1E26" rx="1"/>
-<rect x="684.94" y="122.00" width="20.54" height="2" fill="#2A1E26" rx="1"/>
+<rect x="649.52" y="99.00" width="20.54" height="25.00" fill="#F4799C" rx="1.5"/>
+<text x="659.79" y="94.50" font-size="9" fill="#8A6E7C" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">1</text>
+<rect x="684.94" y="99.00" width="20.54" height="25.00" fill="#F4799C" rx="1.5"/>
+<text x="695.21" y="94.50" font-size="9" fill="#8A6E7C" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">1</text>
 <rect x="720.35" y="122.00" width="20.54" height="2" fill="#2A1E26" rx="1"/>
 <rect x="755.77" y="122.00" width="20.54" height="2" fill="#2A1E26" rx="1"/>
 <rect x="791.19" y="122.00" width="20.54" height="2" fill="#2A1E26" rx="1"/>
