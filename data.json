@@ -1,6 +1,6 @@
 {
  "login": "yinghuajiai",
- "generated_at": "2026-12-08",
+ "generated_at": "2026-12-09",
  "born": "2026-08-24",
  "day_repo": {
   "2026-08-24": {
@@ -207,10 +207,20 @@
    "Nibnya": 4
   },
   "2026-12-08": {
-   "Nibnya": 3
+   "Nibnya": 5
+  },
+  "2026-12-09": {
+   "Nibnya": 1
   }
  },
  "prs": [
+  {
+   "number": 234,
+   "repo": "juggler-ai/juggler",
+   "createdAt": "2026-12-09T08:30:32Z",
+   "mergedAt": null,
+   "state": "OPEN"
+  },
   {
    "number": 188,
    "repo": "juggler-ai/juggler",
@@ -370,7 +380,19 @@
    "topics": [],
    "license": "AGPL-3.0",
    "created": "2026-09-12",
-   "pushed": "2026-12-08"
+   "pushed": "2026-12-09"
+  },
+  {
+   "name": "juggler",
+   "full_name": "yinghuajiai/juggler",
+   "description": "The Juggler Code Agent",
+   "language": "JavaScript",
+   "stars": 0,
+   "fork": true,
+   "topics": [],
+   "license": "AGPL-3.0",
+   "created": "2026-10-12",
+   "pushed": "2026-12-09"
   },
   {
    "name": "yinghuajiai",
@@ -382,7 +404,7 @@
    "topics": [],
    "license": null,
    "created": "2026-10-25",
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-08"
   },
   {
    "name": "windows-closeoreUI-signature",
@@ -419,18 +441,6 @@
    "license": null,
    "created": "2026-08-29",
    "pushed": "2026-12-06"
-  },
-  {
-   "name": "juggler",
-   "full_name": "yinghuajiai/juggler",
-   "description": "The Juggler Code Agent",
-   "language": "JavaScript",
-   "stars": 0,
-   "fork": true,
-   "topics": [],
-   "license": "AGPL-3.0",
-   "created": "2026-10-12",
-   "pushed": "2026-10-30"
   },
   {
    "name": "LogFox",
