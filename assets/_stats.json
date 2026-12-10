@@ -15,11 +15,11 @@
   {
    "year": 2026,
    "month": 12,
-   "total": 66,
-   "active": 9,
-   "days": 9,
+   "total": 88,
+   "active": 10,
+   "days": 10,
    "parts": [
-    65,
+    87,
     1,
     0
    ]
@@ -28,18 +28,26 @@
  "years": [
   {
    "year": 2026,
-   "total": 502,
+   "total": 524,
    "weeks": 16
   }
  ],
  "hourly": {
-  "total": 340,
-  "days": 61,
+  "total": 362,
+  "days": 62,
   "timezone": "Asia/Shanghai (UTC+8)",
   "top_days": [
    {
     "date": "2026-12-06",
     "count": 23
+   },
+   {
+    "date": "2026-12-10",
+    "count": 13
+   },
+   {
+    "date": "2026-12-09",
+    "count": 10
    },
    {
     "date": "2026-12-01",
@@ -52,14 +60,6 @@
    {
     "date": "2026-12-08",
     "count": 5
-   },
-   {
-    "date": "2026-12-07",
-    "count": 4
-   },
-   {
-    "date": "2026-12-02",
-    "count": 3
    }
   ],
   "per_hour": [
@@ -78,23 +78,23 @@
    1,
    8,
    5,
-   7,
+   8,
    18,
-   12,
+   15,
    8,
    26,
-   29,
-   45,
-   69,
-   58
+   34,
+   53,
+   73,
+   59
   ],
   "source_repos": [
    "yinghuajimew/Nibnya",
    "yinghuajimew/yhjmew.no.ore.ui",
    "yinghuajimew/elder-launcher",
    "yinghuajimew/ForceCloseOreUI-android",
-   "yinghuajiai/wer-proxy-poc",
    "yinghuajimew/yinghuaji-ForceCloseOreUI",
+   "yinghuajiai/wer-proxy-poc",
    "yinghuajimew/ForceCloseOreUI-windows",
    "yinghuajimew/windows-closeoreUI-signature",
    "yinghuajiai/windows-closeoreUI-signature",
