@@ -1663,11 +1663,37 @@
    0,
    0,
    0,
+   2,
+   3
+  ],
+  "2026-12-14": [
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   9,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   7,
+   0,
+   1,
+   7,
+   3,
+   5,
+   1,
    0
   ]
  },
- "total": 379,
+ "total": 423,
  "source_repos": [
   "yinghuajimew/Nibnya",
   "yinghuajimew/yhjmew.no.ore.ui",
@@ -1685,5 +1711,5 @@
   "yinghuajimew/CloseOreUI-iOS-IPA-Patcher",
   "yinghuajimew/leveldb-java-src"
  ],
- "scanned_commits": 379
+ "scanned_commits": 423
 }

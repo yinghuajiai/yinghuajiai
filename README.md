@@ -18,14 +18,14 @@
   <img src="assets/legend.svg" alt="图例：粉色提交、紫色开 PR、金色合并" width="900">
 </picture>
 
-> 柱子的高度是当天活动次数，颜色区分类型：提交 119 次 / 开 PR 1 次 / 合并 0 次（本月）。
+> 柱子的高度是当天活动次数，颜色区分类型：提交 163 次 / 开 PR 2 次 / 合并 0 次（本月）。
 > 没有活动的日子不省略，只画一条 2px 的浅刻度——空着的日子也是记录。
 >
 > 小时图按 **北京时间** 分桶，数据来自逐条读取 commit 时间戳。GitHub 的贡献统计覆盖所有分支与仓库，
 > 而 API 只能逐仓库逐分支扫，因此小时图的总数会少于日柱图（约八成），两者的**形状与峰值一致**。
 
 <details open>
-<summary><b>12 月</b> · 12/13 天有活动 · 合计 120</summary>
+<summary><b>12 月</b> · 13/14 天有活动 · 合计 165</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-2026-12-dark.svg">
@@ -36,11 +36,21 @@
 <summary><b>每天</b> · 按小时（Asia/Shanghai (UTC+8)）</summary>
 
 <details open>
-<summary><b>全天累计</b> · 峰值 22 时（73 次）· 共 379 次</summary>
+<summary><b>全天累计</b> · 峰值 22 时（76 次）· 共 423 次</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-hours-all-dark.svg">
   <img src="assets/activity-hours-all.svg" alt="按小时的提交分布（全天累计）" width="900">
+</picture>
+
+</details>
+
+<details>
+<summary><b>12-14</b> · 39 次</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-hours-2026-12-14-dark.svg">
+  <img src="assets/activity-hours-2026-12-14.svg" alt="2026-12-14 的逐小时提交分布" width="900">
 </picture>
 
 </details>
@@ -76,21 +86,11 @@
 </details>
 
 <details>
-<summary><b>12-09</b> · 10 次</summary>
+<summary><b>12-13</b> · 11 次</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-hours-2026-12-09-dark.svg">
-  <img src="assets/activity-hours-2026-12-09.svg" alt="2026-12-09 的逐小时提交分布" width="900">
-</picture>
-
-</details>
-
-<details>
-<summary><b>12-01</b> · 8 次</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-hours-2026-12-01-dark.svg">
-  <img src="assets/activity-hours-2026-12-01.svg" alt="2026-12-01 的逐小时提交分布" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-hours-2026-12-13-dark.svg">
+  <img src="assets/activity-hours-2026-12-13.svg" alt="2026-12-13 的逐小时提交分布" width="900">
 </picture>
 
 </details>
@@ -110,7 +110,7 @@
 </details>
 
 <details>
-<summary><b>2026</b> · 16 周 · 合计 556</summary>
+<summary><b>2026</b> · 17 周 · 合计 601</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-year-2026-dark.svg">
@@ -139,8 +139,8 @@
 
 ## 说明
 
-- 数据来自 GitHub 贡献统计，每天 UTC 00:20 自动重跑；本页生成于 2026-12-13。
+- 数据来自 GitHub 贡献统计，每天 UTC 00:20 自动重跑；本页生成于 2026-12-14。
 - 时间轴起点 2026-08-24（本账号建号日）。更早的提交作者是 `yinghuajimew`，不计入。
 - `yinghuajiai/Nibnya` 与 `yinghuajimew/Nibnya` 是同一份历史（OID 完全一致），只计一次。
-- 账户合计 **556** 次活动。
+- 账户合计 **601** 次活动。
 
