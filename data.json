@@ -1,6 +1,6 @@
 {
  "login": "yinghuajiai",
- "generated_at": "2026-12-15",
+ "generated_at": "2026-12-16",
  "born": "2026-08-24",
  "day_repo": {
   "2026-08-24": {
@@ -216,8 +216,8 @@
    "yhjmew.no.ore.ui": 3,
    "Nibnya": 5,
    "ForceCloseOreUI-android": 3,
-   "ForceCloseOreUI-windows": 1,
-   "yinghuaji-ForceCloseOreUI": 1
+   "yinghuaji-ForceCloseOreUI": 1,
+   "ForceCloseOreUI-windows": 1
   },
   "2026-12-12": {
    "Nibnya": 26
@@ -234,8 +234,9 @@
    "yinghuaji-ForceCloseOreUI": 1
   },
   "2026-12-16": {
-   "yhjmew.no.ore.ui": 1,
-   "ForceCloseOreUI-android": 1
+   "yhjmew.no.ore.ui": 3,
+   "ForceCloseOreUI-android": 1,
+   "yinghuaji-ForceCloseOreUI": 2
   }
  },
  "prs": [
@@ -412,7 +413,7 @@
    "topics": [],
    "license": null,
    "created": "2026-10-25",
-   "pushed": "2026-12-14"
+   "pushed": "2026-12-15"
   },
   {
    "name": "juggler",
