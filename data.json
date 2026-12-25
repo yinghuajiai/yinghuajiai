@@ -1,6 +1,6 @@
 {
  "login": "yinghuajiai",
- "generated_at": "2026-12-24",
+ "generated_at": "2026-12-25",
  "born": "2026-08-24",
  "day_repo": {
   "2026-08-24": {
@@ -261,7 +261,10 @@
    "Nibnya": 8
   },
   "2026-12-24": {
-   "Nibnya": 1
+   "Nibnya": 5
+  },
+  "2026-12-25": {
+   "Nibnya": 5
   }
  },
  "prs": [
@@ -432,13 +435,13 @@
    "name": "Nibnya",
    "full_name": "yinghuajiai/Nibnya",
    "description": "An Android NBT editor for Minecraft Bedrock, powered by Shizuku for /data access. | 一款基于 Shizuku 的安卓 Minecraft 基岩版 NBT 数据编辑器，支持 Android 6~13",
-   "language": "Kotlin",
+   "language": "C",
    "stars": 1,
    "fork": true,
    "topics": [],
    "license": "AGPL-3.0",
    "created": "2026-09-12",
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-25"
   },
   {
    "name": "yinghuajiai",
@@ -450,7 +453,7 @@
    "topics": [],
    "license": null,
    "created": "2026-10-25",
-   "pushed": "2026-12-23"
+   "pushed": "2026-12-24"
   },
   {
    "name": "juggler",
